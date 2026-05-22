@@ -57,12 +57,18 @@ git clone https://github.com/djesharp-code/Esharp.git
 cd Esharp
 ```
 
-2. Open the project in Xcode:
+2. Generate the Xcode project (requires [XcodeGen](https://github.com/yonaskolb/XcodeGen)):
+```bash
+brew install xcodegen
+xcodegen generate
+```
+
+3. Open the project in Xcode:
 ```bash
 open Esharp.xcodeproj
 ```
 
-3. Build and run on iPad simulator or device
+4. Build and run on an iPad simulator or device (iPadOS 16.0+).
 
 ## Usage
 
